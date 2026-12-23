@@ -1,0 +1,9 @@
+project: savantenvs/OpenModScan
+target: fuzz_modbusmessage
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_modbusmessage/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_modbusmessage
+    libfuzzer: true
+    timeout: 5

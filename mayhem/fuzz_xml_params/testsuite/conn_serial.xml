@@ -1,0 +1,1 @@
+<Win><ConnectionDetails ConnectionType="Serial" ExcludeVirtualPorts="true"><SerialConnectionParams PortName="ttyS0" BaudRate="19200" Parity="Even"/></ConnectionDetails></Win>
